@@ -8,13 +8,14 @@ Systems / Components :
 1. Player
 2. Enemy AI
 3. Attack animation & combo
-4. Attack trace & focus
-5. NPC Dialogue
-6. Health / Stamina
-7. Trace for interaction
-8. Lock & Trigger
-9. Interaction & Mover
-10. Item & Inventory
+4. Spawning projectiles
+5. Attack trace & focus
+6. NPC Dialogue
+7. Health / Stamina
+8. Trace for interaction
+9. Lock & Trigger
+10. Interaction & Mover
+11. Item & Inventory
 
 
 ---
